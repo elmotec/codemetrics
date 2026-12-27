@@ -78,8 +78,10 @@ servedocs: docs ## compile the docs watching for changes
 release: ## bump the version and update the changelog
 	uv tool run --from commitizen cz bump -ch --retry
 
-release-push: ## bump the version, update the changelog and push
-	uv tool run --from commitizen cz bump -ch --retry
+release-deps:  ## bump the version, update the change log and push for dependency updates
+	uv tool run --from commitizen cz bump -ch --retry --increment patch --bump-message "build: dependency updates"
+
+push: ## push release and tags
 	git push && git push --tags
 
 dist: clean ## builds source and wheel package
