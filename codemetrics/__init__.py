@@ -7,7 +7,7 @@
 # noinspection SpellCheckingInspection
 __author__ = """Elmotec"""
 __email__ = "elmotec@gmx.com"
-__version__ = "2.0.1"
+__version__ = "2.0.2"
 
 from .cloc import get_cloc
 from .core import (
